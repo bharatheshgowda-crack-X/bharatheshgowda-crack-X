@@ -38,8 +38,10 @@ Currently pursuing **Robotics & AI Engineering at PESCE Mandya** and actively de
 ---
 
 ## 📫 Connect
-- 💼 [LinkedIn](#)  
+- 💼 [LinkedIn - Bharathesh Gowda M R](https://www.linkedin.com/in/bharathesh-gowda-m-r)  
 - 🐙 [GitHub](#)  
-- ✉️ Email: yourname@example.com  
+- ✉️ Email: bharatheshgowdamr@gmail.com  
 
 ---
+
+⭐️ *Feel free to explore my repositories and projects. Contributions, collaborations, and discussions are always welcome!*
