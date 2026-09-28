@@ -1,7 +1,7 @@
-# 🚀 Robotics & AI Engineer | Student at PESCE Mandya
+# 🤖 Bharathesh Gowda M R | Robotics & AI Engineer
 
-Hi there 👋, I'm Shashikala — passionate about Robotics, Artificial Intelligence, and building innovative solutions.  
-Currently pursuing **Robotics & AI Engineering** and exploring cutting‑edge technologies to prepare for internships and future startup ventures.
+Hi there 👋, I'm **Bharathesh Gowda M R** — passionate about Robotics, Artificial Intelligence, and building innovative solutions.  
+Currently pursuing **Robotics & AI Engineering at PESCE Mandya** and actively developing ideas for **robotics startups** while preparing for internships.
 
 ---
 
@@ -11,7 +11,7 @@ Currently pursuing **Robotics & AI Engineering** and exploring cutting‑edge te
 - **Robotics Frameworks**: ROS2
 - **Computer Vision**: SLAM, Localization, Object Detection
 - **Tools & IDEs**: VS Code
-- **Other Interests**: Import/Export Tech Business, AI Storytelling Videos
+- **Startup Focus**: Robotics innovation, automation, and global tech solutions
 
 ---
 
@@ -20,7 +20,7 @@ Currently pursuing **Robotics & AI Engineering** and exploring cutting‑edge te
 - Exploring **SLAM & Localization** for autonomous systems
 - Practicing **Prompt Engineering** for LLM applications
 - Preparing for **internships in Robotics & AI**
-- Developing **AI‑based storytelling content**
+- Developing and working on **robotics startup ideas**
 
 ---
 
@@ -32,7 +32,7 @@ Currently pursuing **Robotics & AI Engineering** and exploring cutting‑edge te
 
 ## 🌍 Goals
 - Launch a **Robotics + AI startup** before completing engineering
-- Create impactful **AI tools and robotics solutions**
+- Create impactful **robotics solutions for industry, healthcare, and agriculture**
 - Contribute to open‑source projects in **ROS2, Computer Vision, and AI**
 
 ---
@@ -43,5 +43,3 @@ Currently pursuing **Robotics & AI Engineering** and exploring cutting‑edge te
 - ✉️ Email: yourname@example.com  
 
 ---
-
-⭐️ *Feel free to explore my repositories and projects. Contributions, collaborations, and discussions are always welcome!*
