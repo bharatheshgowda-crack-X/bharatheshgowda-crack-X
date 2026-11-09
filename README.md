@@ -10,7 +10,7 @@ Currently pursuing **Robotics & AI Engineering at PESCE Mandya** and actively de
 - **AI & ML**: Generative AI, Deep Learning, Machine Learning, Prompt Engineering, LLMs
 - **Robotics Frameworks**: ROS2
 - **Computer Vision**: SLAM, Localization, Object Detection
-- **Tools & IDEs**: VS Code
+- **Tools & IDEs**: VS Code, ardino, antigravty, codeX, claude code
 - **Startup Focus**: Robotics innovation, automation, and global tech solutions
 
 ---
